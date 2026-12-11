@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-jackxyz72-the-3-ingredient-home-recipe-that-tastes-c8a3559f/Baron0224/makefun-recipe-3ing/rank.svg)](https://make.fun/bounty/u-jackxyz72-the-3-ingredient-home-recipe-that-tastes-c8a3559f/leaderboard)
 [![reward](https://make.fun/badge/u-jackxyz72-the-3-ingredient-home-recipe-that-tastes-c8a3559f/Baron0224/makefun-recipe-3ing/reward.svg)](https://make.fun/bounty/u-jackxyz72-the-3-ingredient-home-recipe-that-tastes-c8a3559f)
 
-A one-line, three-ingredient recipe built on patience: mushrooms left completely alone in the pan until they turn mahogany, then glossed with cream and piled on crisp toast for a steakhouse-rich bite from humble ingredients.
+Three cheap ingredients, one sentence, and mostly a lesson in leaving food alone: let the pan do the browning work, finish with something silky to catch all that flavour, and serve it on something crunchy so the contrast survives to the last bite.
 
 ## Run it
 
