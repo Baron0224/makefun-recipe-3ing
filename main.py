@@ -46,7 +46,6 @@ def main() -> None:
     with open(path, "w", encoding="utf-8") as f:
         f.write(LINE + "\n")
     os.chmod(path, 0o644)
-    os.chmod("/output", 0o755)
 
 
 if __name__ == "__main__":
